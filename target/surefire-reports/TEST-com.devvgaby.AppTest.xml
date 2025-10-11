@@ -4,7 +4,7 @@
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="java.vm.version" value="21.0.4+7-LTS"/>
     <property name="sun.boot.library.path" value="C:\Users\GabriellyPontes\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.4.7-hotspot\bin"/>
-    <property name="maven.multiModuleProjectDirectory" value="C:\Users\GabriellyPontes\Documents\QUARTO SEMESTRE\POO\PROJETO-POO\e-commerce"/>
+    <property name="maven.multiModuleProjectDirectory" value="C:\Users\GabriellyPontes\Documents\QUARTO SEMESTRE\POO\e-commerce-poo\e-commerce"/>
     <property name="java.vm.vendor" value="Eclipse Adoptium"/>
     <property name="java.vendor.url" value="https://adoptium.net/"/>
     <property name="guice.disable.misplaced.annotation.check" value="true"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="BR"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="user.dir" value="C:\Users\GabriellyPontes\Documents\QUARTO SEMESTRE\POO\PROJETO-POO\e-commerce"/>
+    <property name="user.dir" value="C:\Users\GabriellyPontes\Documents\QUARTO SEMESTRE\POO\e-commerce-poo\e-commerce"/>
     <property name="java.vm.compressedOopsMode" value="32-bit"/>
     <property name="java.runtime.version" value="21.0.4+7-LTS"/>
     <property name="os.arch" value="amd64"/>
@@ -29,7 +29,7 @@
     <property name="classworlds.conf" value="C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8\bin\m2.conf"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
     <property name="stdout.encoding" value="cp850"/>
-    <property name="java.library.path" value="C:\Users\GabriellyPontes\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.4.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Git\cmd;C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8\bin;C:\ProgramData\ComposerSetup\bin;C:\Program Files\nodejs\;C:\php\php-8.4.6;;C:\Program Files\Docker\Docker\resources\bin;C:\Ruby34-x64\bin;C:\Users\GabriellyPontes\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\GabriellyPontes\AppData\Local\Programs\Python\Python313\;C:\Users\GabriellyPontes\AppData\Local\Programs\Python\Launcher\;C:\Users\GabriellyPontes\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.4.7-hotspot\bin;C:\Users\GabriellyPontes\AppData\Local\Microsoft\WindowsApps;C:\Users\GabriellyPontes\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8\bin;C:\Users\GabriellyPontes\AppData\Roaming\Composer\vendor\bin;C:\Users\GabriellyPontes\AppData\Roaming\npm;C:\php\php-8.4.6;C:\Users\GabriellyPontes\.dotnet\tools;."/>
+    <property name="java.library.path" value="C:\Users\GabriellyPontes\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.4.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Git\cmd;C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8\bin;C:\ProgramData\ComposerSetup\bin;C:\Program Files\nodejs\;C:\php\php-8.4.6;;C:\Program Files\Docker\Docker\resources\bin;C:\Ruby34-x64\bin;C:\Users\GabriellyPontes\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\GabriellyPontes\AppData\Local\Programs\Python\Python313\;C:\Users\GabriellyPontes\AppData\Local\Programs\Python\Launcher\;C:\Users\GabriellyPontes\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.4.7-hotspot\bin;C:\Users\GabriellyPontes\AppData\Local\Microsoft\WindowsApps;C:\Users\GabriellyPontes\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8\bin;C:\Users\GabriellyPontes\AppData\Roaming\Composer\vendor\bin;C:\Users\GabriellyPontes\AppData\Roaming\npm;C:\php\php-8.4.6;C:\Users\GabriellyPontes\.dotnet\tools;c:\Users\GabriellyPontes\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
     <property name="maven.conf" value="C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8/conf"/>
     <property name="jdk.debug" value="release"/>
     <property name="java.class.version" value="65.0"/>
@@ -45,7 +45,7 @@
     <property name="java.class.path" value="C:\Users\GabriellyPontes\Downloads\apache-maven-3.8.8-bin\apache-maven-3.8.8\boot\plexus-classworlds-2.6.0.jar"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.arch.data.model" value="64"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher install -U"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher install"/>
     <property name="java.home" value="C:\Users\GabriellyPontes\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.4.7-hotspot"/>
     <property name="user.language" value="pt"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
